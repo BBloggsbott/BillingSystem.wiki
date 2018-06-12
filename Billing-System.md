@@ -1,0 +1,3 @@
+This is a **Billing System** application. It can handle large stores but is best suited for small stores. It requires Java 8 to run. 
+
+Please read the Instructions before using the application.
