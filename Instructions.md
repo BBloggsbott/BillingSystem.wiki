@@ -4,7 +4,7 @@ This application creates some files. It is best if this application is run in a 
 
 # First Run
 
-When the application is run for the first time, it starts with a set up. You will have to enter a **username**, **password** and a **name**. A user is uniquely identified by the **username**. When these details are entered, the set up continues. The details you entered are used to create a user with admin priviliges. When the set up is completed, a login screen will appear.
+When the application is run for the first time, it starts with a set up. You will have to enter a **username**, **password**, **name**, **GMail EmailID**, and the **Company details**. A user is uniquely identified by the **username**. When these details are entered, the set up continues. The details you entered are used to create a user with admin priviliges. The Email ID isused to connect to ```smtp.gmail.com``` to send emails. When the set up is completed, a login screen will appear.
 
 # Login
 
@@ -32,7 +32,7 @@ When you click on the Search Product button on the Home Screen, you will be redi
 
 # Billing
 
-When you click on the Billing button on the Home Screen, you will be redirected to the Billing Screen. Here, fill in the **ID** and the **Qty** fields and click on the get product button to get the details of the product. If the **Qty** is not entered, it will be taken as '1' by default. Click on the **Add** button to add the item to the bill. To delete an item from the bill, click on that item and click on the **Delete** button. Finally, fill in the **Customer's Name and Email** and click on the **Generate** button to the generate the bill. The bill will be stored as a file in the **bills** directory with bill number as the file name. A copy of the bill will be mailed to the customer.
+When you click on the Billing button on the Home Screen, you will be redirected to the Billing Screen. Here, fill in the **ID** and the **Qty** fields and click on the get product button to get the details of the product. If the **Qty** is not entered, it will be taken as '1' by default. Click on the **Add** button to add the item to the bill. To delete an item from the bill, click on that item and click on the **Delete** button. Finally, fill in the **Customer's Name and Email** and click on the **Generate** button to the generate the bill. Your **Gmail password** will be requested. This password will be used with the Email ID entered during set up to connect to ```smpt.gmail.com``` for sending emails. The password is not stored. The bill will be stored as a file in the **bills** directory with bill number as the file name. A copy of the bill will be mailed to the customer.
 
 # Stock Statement
 
