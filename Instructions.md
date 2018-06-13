@@ -34,6 +34,10 @@ When you click on the Search Product button on the Home Screen, you will be redi
 
 When you click on the Billing button on the Home Screen, you will be redirected to the Billing Screen. Here, fill in the **ID** and the **Qty** fields and click on the get product button to get the details of the product. If the **Qty** is not entered, it will be taken as '1' by default. Click on the **Add** button to add the item to the bill. To delete an item from the bill, click on that item and click on the **Delete** button. Finally, fill in the **Customer's Name and Email** and click on the **Generate** button to the generate the bill. The bill will be stored as a file in the **bills** directory with bill number as the file name. A copy of the bill will be mailed to the customer.
 
+# Stock Statement
+
+When you click on the **Stock Statement** button on the Home screen, you will get a message saying that the Stock statement generation has started. Click on **OK** to start the generation. You will get a message saying that the generation is complete. Keep the application open until you get this message.
+
 # User Handling (Admin only)
 
 When an admin is logged in, an extra button appears on the Home Screen, the **User Handling** button. When this button is clicked, the User Handling Screen is shown. Click on the buttons to perform the corresponding tasks.
